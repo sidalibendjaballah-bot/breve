@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Brève</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/1828/1828884.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="background"></div>
+
+  <!-- Page de connexion -->
+  <section class="login-container" id="login">
+    <h1><i class="fa-solid fa-newspaper"></i> <span>La Brève</span></h1>
+    <p class="subtitle">L’information courte, claire et rapide.</p>
+    <input type="text" id="nom" placeholder="Nom">
+    <input type="text" id="prenom" placeholder="Prénom">
+    <input type="email" id="email" placeholder="Email">
+    <input type="password" id="password" placeholder="Mot de passe">
+    <button onclick="login()"><i class="fa-solid fa-right-to-bracket"></i> Se connecter</button>
+  </section>
+
+  <!-- Application principale -->
+  <section class="app-container" id="app" style="display:none;">
+    <h2 id="welcome"></h2>
+    <div class="buttons">
+      <button onclick="showContent('definition')"><i class="fa-solid fa-circle-info"></i> Qu’est-ce que La Brève ?</button>
+      <button onclick="showContent('creation')"><i class="fa-solid fa-pen-nib"></i> Comment créer une brève ?</button>
+      <button onclick="showContent('exemples')"><i class="fa-solid fa-lightbulb"></i> Exemples de brèves</button>
+      <button onclick="showContent('ecrire')"><i class="fa-solid fa-keyboard"></i> J’écris ma brève</button>
+    </div>
+    <div class="content" id="content"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
